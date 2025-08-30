@@ -1,0 +1,213 @@
+/* START css reset */
+
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+/* DONE css reset */
+
+/* Fonts*/
+
+@font-face {
+  font-family: dark-fantasy-header;
+  src: url(./fonts/Cinzel_Decorative/CinzelDecorative-Regular.ttf);
+}
+@font-face {
+  font-family: dark-fantasy-text;
+  src: url(./fonts/EB_Garamond/EBGaramond-VariableFont_wght.ttf);
+}
+
+h1 {
+  font-family: my-cool-font, sans-serif;
+}
+
+:root{
+    --body-background-color: rgb(24, 24, 29);
+    --header-background-color: rgba(11, 11, 14, 0.596);
+    --button-background-color: rgb(63, 63, 63);
+    --button-hover-background-color: rgb(41, 40, 40);
+    --content-background-color: rgb(24, 24, 29);
+}
+
+/* html{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+} */
+
+body{
+    background-image: url(./img/restaurant_picture.png);
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+
+
+    font-family: dark-fantasy-text;
+    color: white;
+}
+
+h1{
+    justify-self: center;
+    font-family: dark-fantasy-header;
+}
+
+header nav{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+
+    height: 80px;
+    padding: 10px 0px;
+
+    background-color: var(--header-background-color);
+}
+
+header{
+    margin-bottom: 40px;
+}
+
+button{
+    background-color: var(--button-background-color);
+    color: white;
+
+    padding: 10px;
+    font-size: 18px;
+
+    border: unset;
+    transition: transform 0.3s ease-out;
+}
+
+button:hover{
+    background-color: var(--button-hover-background-color);
+    transform: scale(1.1);
+}
+
+div#content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    height: 100%;
+    min-height: 80vh;
+}
+
+.item{
+    border: solid 10px black;
+    border-radius: 20px;
+    padding: 40px;
+    background-color: var(--header-background-color);
+
+    max-width: 600px;
+}
+
+.item h1{
+    margin-bottom: 10px;
+}
+
+.item p, .item li{
+    font-size: 20px;
+}
+
+.work-hours span{
+    font-weight: bold;
+}
+
+
+.home-page-greeting{
+    justify-self: center;
+    text-align: center;
+    /* flex-grow: 1; */
+}
+
+.title{
+  font-size: 64px;
+}
+
+
+.menu{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px
+}
+.food{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap:20px;
+  min-width: 300px;
+  padding: 20px;
+  height: 750px;
+}
+.food h1, .food p{
+  text-align: center;
+}
+
+.food img{
+  width: 300px;
+}
+
+@media (max-width: 600px){
+  .food{
+    height: auto;
+  }
+}
